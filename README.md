@@ -28,7 +28,10 @@
 
 ### 💻 Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,matlab,mysql,bash&perline=8" alt="Languages"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" title="C" width="48" height="48"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="48" height="48"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL" width="48" height="48"/>
 </p>
 
 ### 🧠 Machine Learning & AI
@@ -36,25 +39,25 @@
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&perline=8" alt="ML and AI frameworks"/>
 </p>
 
-### 🗄️ Data Engineering & Dev Tools
+### 🧰 Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,ubuntu,git,github,vscode,latex&perline=9" alt="Data and dev tools"/>
+  <img src="https://skillicons.dev/icons?i=mysql,linux,ubuntu,postgres,docker,git,github,vscode,latex&perline=9" alt="Tools"/>
 </p>
 
 ---
 
 <h2>
-  <img src="https://upload.wikimedia.org/wikipedia/en/a/a2/IIT_Gandhinagar_Logo.svg" alt="IIT Gandhinagar" height="48" align="center"/>
+  <img src="https://upload.wikimedia.org/wikipedia/ta/a/a2/IIT_Gandhinagar_Logo.svg" alt="IIT Gandhinagar" height="48" align="center"/>
   &nbsp;BTech · Mechanical Engineering (Minor in CSE) · IIT Gandhinagar
 </h2>
 
 - ⚙️ Designed mechanical parts and assemblies across several CAD tools
-- 🤖 Worked on robotics and embedded systems
+- 🤖 Worked on robotics projects
 - 💡 My CAD design portfolio is available at [**CAD Portfolio**](https://gajanansd.github.io/CADPortfolio.github.io/)
 
-### 🤖 Robotics & Embedded
+### 🤖 Robotics
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi&perline=8" alt="Robotics and embedded"/>
+  <img src="https://skillicons.dev/icons?i=arduino,matlab&perline=8" alt="Arduino and MATLAB"/>
 </p>
 
 ### 📐 CAD Software
